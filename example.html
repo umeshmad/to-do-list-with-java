@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Element Example</title>
+</head>
+<body>
+  <h2>My JavaScript Create Element Test</h2>
+  <button id="addBtn">Add New Item</button>
+  <ul id="myList"></ul>
+
+  <script>
+    // Get the button and list
+    const addBtn = document.getElementById("addBtn");
+    const myList = document.getElementById("myList");
+
+    // When button is clicked
+    addBtn.addEventListener("click", () => {
+      // 1. Create a new <li>
+      const li = document.createElement("li");
+
+      // 2. Add some text to it
+      li.textContent = "I am a new list item!";
+
+      // 3. Add <li> to the <ul>
+      myList.appendChild(li);
+    });
+  </script>
+</body>
+</html>
